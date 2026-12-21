@@ -1,0 +1,108 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #202b40;
+}
+
+header {
+    background-color: #142746;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+button {
+    background-color: #3478db;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #245eaf;
+}
+
+.welcome {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #e6edfa;
+}
+
+.welcome h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.welcome p {
+    font-size: 18px;
+    color: #526078;
+    margin-bottom: 30px;
+}
+
+.subjects {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.subjects h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.subject-card {
+    display: inline-block;
+    background-color: white;
+    width: 320px;
+    padding: 30px;
+    margin: 12px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.subject-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.subject-card p {
+    color: #526078;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: #142746;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}

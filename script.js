@@ -424,23 +424,3 @@ document.getElementById("resetProgress").addEventListener(
 
 // Load saved progress when the website opens
 
-function updateProgress() {
-
-    document.getElementById("sessionsCount").textContent =
-        progress.sessions;
-
-    document.getElementById("questionsAnswered").textContent =
-        progress.answered;
-
-    let average = 0;
-
-    if (progress.answered > 0) {
-        average = Math.round(
-            (progress.correct / progress.answered) * 100
-        );
-    }
-
-    document.getElementById("averageScore").textContent =
-        average + "%";
-
-}

@@ -11,51 +11,215 @@
 <body>
 
     <header>
-        <h1>BrightRoute AI</h1>
+        <a href="#" class="logo">BrightRoute <span>AI</span></a>
 
         <nav>
             <a href="#home">Home</a>
             <a href="#practice">Practice</a>
+            <a href="#progress">Progress</a>
             <a href="#about">About</a>
-            <button>Log In</button>
         </nav>
+
+        <button class="header-button" id="headerPractice">
+            Start Learning
+        </button>
     </header>
 
-    <main id="home">
+    <main>
 
-        <section class="welcome">
-            <h2>Your Path to a Better SAT Score</h2>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">YOUR PERSONAL SAT LEARNING PLATFORM</p>
 
-            <p>
-                Practice smarter, understand your mistakes,
-                and prepare for the SAT with AI-powered tutoring.
-            </p>
+                <h1>Your Path to a <span>Better SAT Score.</span></h1>
 
-            <button id="startButton">Start Practicing</button>
+                <p class="hero-description">
+                    Practice smarter, understand your mistakes,
+                    and build confidence with personalized SAT preparation.
+                </p>
+
+                <button class="primary-button" id="startButton">
+                    Start Practicing
+                </button>
+
+                <p class="small-text">
+                    Practice at your own pace. Improve one question at a time.
+                </p>
+            </div>
         </section>
 
-        <section id="practice" class="subjects">
-
-            <h2>Choose Your Subject</h2>
-
-            <div class="subject-card">
-                <h3>SAT Math</h3>
-                <p>Practice algebra, advanced math, and problem solving.</p>
-                <button>Start Math</button>
+        <section class="features">
+            <div class="feature">
+                <h3>Practice</h3>
+                <p>Work through original SAT-style questions.</p>
             </div>
 
-            <div class="subject-card">
-                <h3>Reading and Writing</h3>
-                <p>Improve grammar, comprehension, and analytical skills.</p>
-                <button>Start Reading</button>
+            <div class="feature">
+                <h3>Learn</h3>
+                <p>Understand answers with helpful explanations.</p>
             </div>
 
+            <div class="feature">
+                <h3>Improve</h3>
+                <p>Track your results as you continue practicing.</p>
+            </div>
+        </section>
+
+        <section class="practice-section" id="practice">
+
+            <div class="section-heading">
+                <p class="eyebrow">START LEARNING</p>
+                <h2>Choose Your Subject</h2>
+                <p>Select a subject to begin your SAT practice.</p>
+            </div>
+
+            <div class="subject-container">
+
+                <div class="subject-card">
+                    <div class="subject-icon">∑</div>
+                    <h3>SAT Math</h3>
+                    <p>
+                        Practice algebra, advanced math,
+                        problem solving, and data analysis.
+                    </p>
+                    <button class="primary-button" id="mathButton">
+                        Start Math
+                    </button>
+                </div>
+
+                <div class="subject-card">
+                    <div class="subject-icon">Aa</div>
+                    <h3>Reading and Writing</h3>
+                    <p>
+                        Improve grammar, comprehension,
+                        vocabulary, and analytical skills.
+                    </p>
+                    <button class="primary-button" id="readingButton">
+                        Start Reading
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="quiz-section" id="quizSection" hidden>
+
+            <div class="quiz-header">
+                <button class="back-button" id="backButton">
+                    ← Back to Subjects
+                </button>
+
+                <p id="quizSubject">SAT Practice</p>
+            </div>
+
+            <div class="quiz-card">
+
+                <div class="quiz-top">
+                    <span id="questionNumber">Question 1</span>
+                    <span id="questionCount">1 of 5</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="questionProgress"></div>
+                </div>
+
+                <h2 id="questionText">Question goes here</h2>
+
+                <div class="answer-options" id="answerOptions"></div>
+
+                <div id="feedback" class="feedback" hidden>
+                    <h3 id="feedbackTitle"></h3>
+                    <p id="feedbackText"></p>
+                </div>
+
+                <div class="quiz-actions">
+                    <button class="primary-button" id="submitAnswer" disabled>
+                        Check Answer
+                    </button>
+
+                    <button class="primary-button" id="nextQuestion" hidden>
+                        Next Question →
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="results-section" id="resultsSection" hidden>
+
+            <div class="results-card">
+                <p class="eyebrow">PRACTICE COMPLETED</p>
+                <h2>Great Work!</h2>
+
+                <p class="result-score" id="finalScore">0/5</p>
+
+                <p id="resultMessage"></p>
+
+                <button class="primary-button" id="retryButton">
+                    Practice Again
+                </button>
+
+                <button class="secondary-button" id="resultsHome">
+                    Back to Subjects
+                </button>
+            </div>
+
+        </section>
+
+        <section class="progress-section" id="progress">
+
+            <div class="section-heading">
+                <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+                <h2>Your Progress</h2>
+                <p>Keep track of your practice sessions.</p>
+            </div>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <h3 id="sessionsCount">0</h3>
+                    <p>Completed Sessions</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="averageScore">0%</h3>
+                    <p>Average Accuracy</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="questionsAnswered">0</h3>
+                    <p>Questions Answered</p>
+                </div>
+
+            </div>
+
+            <button class="secondary-button" id="resetProgress">
+                Reset Progress
+            </button>
+
+        </section>
+
+        <section class="about-section" id="about">
+            <p class="eyebrow">ABOUT BRIGHTROUTE AI</p>
+            <h2>A Clearer Path to SAT Preparation</h2>
+
+            <p>
+                BrightRoute AI is an independent SAT preparation platform
+                designed to help students practice, learn from mistakes,
+                and improve their understanding of important concepts.
+            </p>
         </section>
 
     </main>
 
-    <footer id="about">
-        <p>BrightRoute AI | Independent SAT Preparation Platform</p>
+    <footer>
+        <h3>BrightRoute AI</h3>
+        <p>Your Path to a Better SAT Score.</p>
+        <p class="copyright">
+            © 2026 BrightRoute AI. Independent SAT Preparation Platform.
+        </p>
     </footer>
 
     <script src="script.js"></script>
